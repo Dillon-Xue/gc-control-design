@@ -1,6 +1,13 @@
 ---
 name: gc-control-design
+slug: gc-control-design
+version: 1.0.0
+displayName: 控制器锻造台·反馈增益师
 description: 设计控制器、调节反馈增益、追求最速/时间最优、优化积分指标、处理多变量耦合系统解耦与协调控制。
+summary: 调 PID、整定反馈增益、做最速/最优控制与多变量解耦协调，控制器一站式锻造。
+tags: [控制器设计, PID, 反馈控制, 增益整定, 最优控制, 时间最优, 最速, 解耦控制, 协调控制, 多变量, 鲁棒, 调节系统]
+homepage: https://github.com/Dillon-Xue/gc-control-design
+license: MIT
 ---
 
 # 控制律设计与最优控制（gc-control-design）
